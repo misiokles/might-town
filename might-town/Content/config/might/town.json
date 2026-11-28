@@ -72,7 +72,7 @@
 						"ore" : 5,
 						"gold" : 2000
 					},
-					"id" : 0
+					
 				},
 				"mageGuild2" :
 				{
@@ -88,7 +88,7 @@
 						"gems" : 4,
 						"gold" : 1000
 					},
-					"id" : 1,
+					
 					"upgrades" : "mageGuild1"
 				},
 				"mageGuild3" :
@@ -105,7 +105,7 @@
 						"gems" : 6,
 						"gold" : 1000
 					},
-					"id" : 2,
+					
 					"upgrades" : "mageGuild2"
 				},
 				"mageGuild4" :
@@ -122,7 +122,7 @@
 						"gems" : 8,
 						"gold" : 1000
 					},
-					"id" : 3,
+					
 					"requires" : [ "caravan" ],
 					"upgrades" : "mageGuild3"
 				},
@@ -135,7 +135,7 @@
 						"wood" : 5,
 						"gold" : 500
 					},
-					"id" : 5
+					
 				},
 				"dock" :
 				{
@@ -146,7 +146,7 @@
 						"wood" : 20,
 						"gold" : 2000
 					},
-					"id" : 6
+					
 				},
 				"fort" :
 				{					
@@ -158,7 +158,7 @@
 						"ore" : 20,
 						"gold" : 5000
 					},
-					"id" : 7
+					
 				},
 				"citadel" :
 				{
@@ -169,7 +169,7 @@
 						"ore" : 5,
 						"gold" : 2500
 					},
-					"id" : 8,
+					
 					"upgrades" : "fort"
 				},
 				"castle" :
@@ -182,14 +182,14 @@
 						"ore" : 10,
 						"gold" : 5000
 					},
-					"id" : 9,
+					
 					"upgrades" : "citadel"
 				},
 				"villageHall" :
 				{
 					"name" : "Village Hall",
 					"description" : "The Village Hall allows you to purchase town structures and earns your kingdom 500 gold per day.",
-					"id" : 10,
+					
 					"mode" : "auto"
 				},
 				"townHall" :
@@ -200,7 +200,7 @@
 					{
 						"gold" : 2500
 					},
-					"id" : 11,
+					
 					"requires" : [ "tavern" ],
 					"upgrades" : "villageHall"
 				},
@@ -213,7 +213,7 @@
 						"gold" : 5000
 					},
 					"requires" : [ "allOf", ["mageGuild1"], ["marketplace"], ["blacksmith"] ],
-					"id" : 12,
+					
 					"upgrades" : "townHall"
 				},
 				"capitol" :
@@ -224,7 +224,7 @@
 					{
 						"gold" : 10000
 					},
-					"id" : 13,
+					
 					"requires" : [ "castle" ],
 					"upgrades" : "cityHall"
 				},
@@ -238,7 +238,7 @@
 						"wood" : 5,
 						"gold" : 500
 					},
-					"id" : 14
+					
 				},
 				"resourceSilo" :
 				{
@@ -251,7 +251,7 @@
 					},
 					"requires" : [ "marketplace" ],
 					"produce": { "gems": 1 },
-					"id" : 15
+					
 				},
 				"blacksmith" :
 				{
@@ -263,7 +263,7 @@
 						"wood" : 5,
 						"gold" : 1000
 					},
-					"id" : 16
+					
 				},
 				"hordeHalflings" :
 				{
@@ -272,7 +272,7 @@
 					"cost" : {
 						"gold" : 1000
 					},
-					"id" : 18,
+					
 				},
 				"hordeHalflingsUpgr" :
 				{
@@ -281,7 +281,7 @@
 					"cost" : {
 						"gold" : 1000
 					},
-					"id" : 19,
+					
 					"requires" : [ "hordeHalflings" ],
 
 				},
@@ -291,7 +291,7 @@
 					"produce" : { "gold" : 250 },
 					"name" : "Caravan",
 
-					"id" : 24
+					
 				},
 				"boat" :
 				{
@@ -301,7 +301,7 @@
 						"gold" : 1000
 					},
 					"requires" : [ "dock" ],
-					"id" : 20
+					
 				},
 				"arena" :
 				{
@@ -312,14 +312,14 @@
 						"gold" : 1000
 					},
 					"requires" : [ "allOf", ["fort"], ["cityHall"], ["mageGuild1"]],
-					"id" : 17
+					
 				},
 				"grail" :
 				{
 					"description" : "Provides 5000 gold per day. Also, the creature growth in this town increases by 100%, and the creature growth in all of the player's other Strongholds increases by 25%.",
 					"name" : "Festival of Life",
 					"produce": { "gold": 5000 },
-					"id" : 26,
+					
 					"mode" : "grail"
 				},
 				"dwelling1" :
@@ -332,7 +332,7 @@
 						"ore" : 5
 					},
 					"requires" : [ "fort" ],
-					"id" : 30
+					
 				},
 				"dwelling2" :
 				{
@@ -344,7 +344,7 @@
 						"ore" : 5
 					},
 					"requires" : [ "dwelling1" ],
-					"id" : 31
+					
 				},
 				"dwelling3" :
 				{
@@ -355,7 +355,7 @@
 						"wood" : 5
 					},
 					"requires" : [ "allOf", ["mageGuild1"], ["dwelling2"] ],
-					"id" : 32
+					
 				},
 				"dwelling4" :
 				{
@@ -367,7 +367,7 @@
 						"ore" : 10
 					},
 					"requires" : [ "allOf", ["mageGuild1"], ["dwelling2"] ],
-					"id" : 33
+					
 				},
 				"dwelling5" :
 				{
@@ -378,7 +378,7 @@
 						"wood" : 15
 					},
 					"requires" : [ "dwelling3" ],
-					"id" : 34
+					
 				},
 				"dwelling6" :
 				{
@@ -394,7 +394,7 @@
 						"mercury" : 3
 					},
 					"requires" : [ "dwelling4" ],
-					"id" : 35
+					
 				},
 				"dwelling7" :
 				{
@@ -407,7 +407,7 @@
 						"mercury" : 10
 					},
 					"requires" : [ "allOf", ["dwelling5"], ["dwelling4"] ],
-					"id" : 36
+					
 				},
 				"dwellingUpgrade7" :
 				{
@@ -419,7 +419,7 @@
 						"wood" : 15,
 						"mercury" : 10
 					},
-					"id" : 43,
+					
 					"requires" : [ "mageGuild2" ],
 					"upgrades" : "dwelling7"
 				}
