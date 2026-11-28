@@ -1,36 +1,30 @@
 {
-	"abegga" :
-	{
+	"abegga" : {
 		"class" : "haruspex",
-	    "female" : true,
-		"texts" :
-		{
+		"female" : true,
+		"texts" : {
 			"name" : "Abegga",
 
 			"biography" : "Abegga was the leader of her tribe and a mother of eight when King Kilgor called for her people to join his army. For her people's sake, Abegga refused and marched them into the wilderness, where they were hunted and killed like common criminals until the Reckoning provided a means of escape.",
-			"specialty" :
-			{
+			"specialty" : {
 				"description" : "Intelligence bonus",
 				"tooltip" : "",
 				"name" : "Intelligence"
 			}
 		},
 
-		"images" :
-		{
+		"images" : {
 			"specialtySmall" : "might/heroes/abegga/spec-small.png",
 			"specialtyLarge" : "might/heroes/abegga/spec-large.png",
 			"large" : "might/heroes/abegga/portrait-large.png",
 			"small" : "might/heroes/abegga/portrait-small.png"
 		},
 
-		"spellbook" :
-		[
+		"spellbook" : [
 			"disguise"
 		],
 
-		"army" :
-		[
+		"army" : [
 			{
 				"creature" : "zerker",
 				"max" : 30,
@@ -48,8 +42,7 @@
 			}
 		],
 
-		"skills" :
-		[
+		"skills" : [
 			{
 				"level" : "basic",
 				"skill" : "wisdom"
@@ -59,7 +52,7 @@
 				"skill" : "intelligence"
 			}
 		],
-		
+
 		"specialty" : {
 			"bonuses" : {
 				"intelligence" : {
@@ -73,4 +66,3 @@
 		}
 	}
 }
-

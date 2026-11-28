@@ -1,29 +1,24 @@
 {
-	"khorrun" :
-	{
+	"khorrun" : {
 		"class" : "bzerk",
-		"texts" :
-		{
+		"texts" : {
 			"name" : "Khorrun",
 			"biography" : "Khorrun's small, nomadic tribe dwelled in a harsh desert far from civilization. Nonetheless, bandits slaughtered his entire tribe while he was away gathering water. Now, he wanders the world alone. Like his people, Khorrun is quick to anger, slow to forgive, and intensely loyal to those that win his respect.",
-			"specialty" :
-			{
+			"specialty" : {
 				"description" : "Bonus of Armorer",
 				"tooltip" : "",
 				"name" : "Armorer"
 			}
 		},
 
-		"images" :
-		{
+		"images" : {
 			"specialtySmall" : "might/heroes/khorrun/spec-small.png",
 			"specialtyLarge" : "might/heroes/khorrun/spec-large.png",
 			"large" : "might/heroes/khorrun/portrait-large.png",
 			"small" : "might/heroes/khorrun/portrait-small.png"
 		},
 
-		"army" :
-		[
+		"army" : [
 			{
 				"creature" : "zerker",
 				"max" : 30,
@@ -51,7 +46,7 @@
 				"skill" : "tactics"
 			}
 		],
-		
+
 		"specialty" : {
 			"bonuses" : {
 				"armorer" : {

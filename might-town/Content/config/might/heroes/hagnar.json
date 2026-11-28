@@ -1,29 +1,24 @@
 {
-	"hagnar" :
-	{
+	"hagnar" : {
 		"class" : "bzerk",
-		"texts" :
-		{
+		"texts" : {
 			"name" : "Hagnar",
 			"biography" : "Hagnar is a veteran of more wars than he can count. He hasn't always been proud of his victories, but he has always acted honorably even when his fellow Barbarians have not. He still fights to protect his people even though he has reached the age when most men put down the sword.",
-			"specialty" :
-			{
+			"specialty" : {
 				"description" : "Bonus of Ogre Magi",
 				"tooltip" : "",
 				"name" : "Ogre Magi"
 			}
 		},
 
-		"images" :
-		{
+		"images" : {
 			"specialtySmall" : "might/heroes/hagnar/spec-small.png",
 			"specialtyLarge" : "might/heroes/hagnar/spec-large.png",
 			"large" : "might/heroes/hagnar/portrait-large.png",
 			"small" : "might/heroes/hagnar/portrait-small.png"
 		},
 
-		"army" :
-		[
+		"army" : [
 			{
 				"creature" : "zerker",
 				"max" : 30,
@@ -41,8 +36,7 @@
 			}
 		],
 
-		"skills" :
-		[
+		"skills" : [
 			{
 				"level" : "basic",
 				"skill" : "diplomacy"
@@ -52,7 +46,7 @@
 				"skill" : "resistance"
 			}
 		],
-		
+
 		"specialty" : {
 			"creature" : "omag"
 		}

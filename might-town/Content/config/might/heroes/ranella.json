@@ -1,36 +1,30 @@
 {
-	"ranella" :
-	{
+	"ranella" : {
 		"class" : "haruspex",
 		"female" : true,
-		"texts" :
-		{
+		"texts" : {
 			"name" : "Ranella",
 			"biography" : "Sinewy Ranella is far stronger than she appears. She has bested many men in feats of strength and endurance, taking great pleasure in these victories. These days, however, she has become more of a mercenary and won't even accept a challenge unless there is a wager attached to it.",
 
-			"specialty" :
-			{
+			"specialty" : {
 				"description" : "Bonus of Weakness",
 				"tooltip" : "",
 				"name" : "Weakness"
 			}
 		},
 
-		"images" :
-		{
+		"images" : {
 			"specialtySmall" : "might/heroes/ranella/spec-small.png",
 			"specialtyLarge" : "might/heroes/ranella/spec-large.png",
 			"large" : "might/heroes/ranella/portrait-large.png",
 			"small" : "might/heroes/ranella/portrait-small.png"
 		},
 
-		"spellbook" :
-		[
+		"spellbook" : [
 			"weakness"
 		],
 
-		"army" :
-		[
+		"army" : [
 			{
 				"creature" : "zerker",
 				"max" : 30,
@@ -47,8 +41,7 @@
 				"min" : 4
 			}
 		],
-		"skills" :
-		[
+		"skills" : [
 			{
 				"level" : "basic",
 				"skill" : "wisdom"
@@ -58,7 +51,7 @@
 				"skill" : "waterMagic"
 			}
 		],
-		
+
 		"specialty" : {
 			"bonuses" : {
 				"weakness" : {
@@ -70,4 +63,3 @@
 		}
 	}
 }
-

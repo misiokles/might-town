@@ -1,35 +1,29 @@
 {
-	"drenka" :
-	{
+	"drenka" : {
 		"class" : "haruspex",
-		"female" : true,		
-		"texts" :
-		{
+		"female" : true,
+		"texts" : {
 			"name" : "Drenka",
 			"biography" : "Ogres usually rely on traps or ambushes when hunting, but Drenka has been known to track her prey for days before finally catching it unaware and killing it with her bare hands. No one quite knows where she picked up these skills, but she's an invaluable addition to her clan.",
-			"specialty" :
-			{
+			"specialty" : {
 				"description" : "Bonus of Sorcery",
 				"tooltip" : "",
 				"name" : "Sorcery"
 			}
 		},
 
-		"images" :
-		{
+		"images" : {
 			"specialtySmall" : "might/heroes/drenka/spec-small.png",
 			"specialtyLarge" : "might/heroes/drenka/spec-large.png",
 			"large" : "might/heroes/drenka/portrait-large.png",
 			"small" : "might/heroes/drenka/portrait-small.png"
 		},
 
-		"spellbook" :
-		[
+		"spellbook" : [
 			"magicArrow"
 		],
 
-		"army" :
-		[
+		"army" : [
 			{
 				"creature" : "zerker",
 				"max" : 30,
@@ -47,8 +41,7 @@
 			}
 		],
 
-		"skills" :
-		[
+		"skills" : [
 			{
 				"level" : "basic",
 				"skill" : "wisdom"
@@ -58,7 +51,7 @@
 				"skill" : "sorcery"
 			}
 		],
-		
+
 		"specialty" : {
 			"bonuses" : {
 				"sorcery" : {

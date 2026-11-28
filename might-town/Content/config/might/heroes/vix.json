@@ -1,35 +1,29 @@
 {
-	"vix" :
-	{
+	"vix" : {
 		"class" : "haruspex",
-		"female" : true,		
-		"texts" :
-		{
+		"female" : true,
+		"texts" : {
 			"name" : "Vix",
 			"biography" : "Vix is capable of defeating opponents twice her size due to her uncanny reflexes, running and dodging as quick as a deer being chased by a cougar. Now that she has embarked on a life of adventure, she seeks the thrill that comes from risking her life in every way possible.",
-			"specialty" :
-			{
+			"specialty" : {
 				"description" : "Bonus of Sorcery",
 				"tooltip" : "",
 				"name" : "Sorcery"
 			}
 		},
 
-		"images" :
-		{
+		"images" : {
 			"specialtySmall" : "might/heroes/vix/spec-small.png",
 			"specialtyLarge" : "might/heroes/vix/spec-large.png",
 			"large" : "might/heroes/vix/portrait-large.png",
 			"small" : "might/heroes/vix/portrait-small.png"
 		},
 
-		"spellbook" :
-		[
+		"spellbook" : [
 			"magicArrow"
 		],
 
-		"army" :
-		[
+		"army" : [
 			{
 				"creature" : "zerker",
 				"max" : 30,
@@ -47,8 +41,7 @@
 			}
 		],
 
-		"skills" :
-		[
+		"skills" : [
 			{
 				"level" : "basic",
 				"skill" : "wisdom"
@@ -58,7 +51,7 @@
 				"skill" : "sorcery"
 			}
 		],
-		
+
 		"specialty" : {
 			"bonuses" : {
 				"sorcery" : {

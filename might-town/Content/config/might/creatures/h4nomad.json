@@ -1,63 +1,52 @@
 {
-    "h4nomad":
-	{
-		"name" :
-		{
+	"h4nomad" : {
+		"name" : {
 			"plural" : "Nomads",
 			"singular" : "Nomad"
 		},
-		"advMapAmount" :
-		{
+		"advMapAmount" : {
 			"max" : 12,
 			"min" : 8
 		},
 		"faction" : "might",
 		"aiValue" : 1300,
-		"hasDoubleWeek": true,
+		"hasDoubleWeek" : true,
 		"attack" : 12,
-		"cost" :
-		{
+		"cost" : {
 			"gold" : 380
 		},
-		"damage" :
-		{
+		"damage" : {
 			"max" : 10,
 			"min" : 8
 		},
 		"defense" : 12,
 		"fightValue" : 1100,
-		"graphics" :
-		{
+		"graphics" : {
 			"animation" : "might/battle/creatures/h4nomad.def",
 			"map" : "might/map/h4nomadmini.def",
 			"iconSmall" : "might/iconsSmall/h4nomads.bmp",
 			"iconLarge" : "might/iconsBig/h4nomadl.bmp",
 			"timeBetweenFidgets" : 1,
-			"animationTime" :
-			{
-				"walk" : 1.00,
-				"idle" : 10.00,
-				"attack" : 1.00
+			"animationTime" : {
+				"walk" : 1.0,
+				"idle" : 10.0,
+				"attack" : 1.0
 			}
-	
 		},
-	    "doubleWide" : true,
-        "growth" : 4,
+		"doubleWide" : true,
+		"growth" : 4,
 		"hitPoints" : 40,
 		"level" : 4,
-		"sound" :
-		{
-			"attack": "might/h4nomadatk.wav",
-			"defend": "might/h4nomadhit.wav",
-			"killed": "might/h4nomaddie.wav",
-			"move": "might/h4nomadwalk.wav",
-			"wince": "might/h4nomadhit.wav"
- 		},
+		"sound" : {
+			"attack" : "might/h4nomadatk.wav",
+			"defend" : "might/h4nomadhit.wav",
+			"killed" : "might/h4nomaddie.wav",
+			"move" : "might/h4nomadwalk.wav",
+			"wince" : "might/h4nomadhit.wav"
+		},
 		"speed" : 8,
-		"abilities":
-		{
-			"extraAttack" :
-			{
+		"abilities" : {
+			"extraAttack" : {
 				"type" : "ADDITIONAL_ATTACK",
 				"val" : 1
 			}

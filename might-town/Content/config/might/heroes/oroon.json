@@ -1,36 +1,30 @@
 {
-	"oroon" :
-	{
+	"oroon" : {
 		"class" : "haruspex",
 		"female" : true,
-		"texts" :
-		{
+		"texts" : {
 			"name" : "Oroon",
 			"biography" : "Oroon is a real scrapper who will simply toss aside a broken weapon and fight with her teeth and bare hands, never once thinking about surrender. She may not be a large woman (in fact, she's quite small) but she wins fights through sheer tenacity.",
 
-			"specialty" :
-			{
+			"specialty" : {
 				"description" : "Bonus of Weakness",
 				"tooltip" : "",
 				"name" : "Weakness"
 			}
 		},
 
-		"images" :
-		{
+		"images" : {
 			"specialtySmall" : "might/heroes/oroon/spec-small.png",
 			"specialtyLarge" : "might/heroes/oroon/spec-large.png",
 			"large" : "might/heroes/oroon/portrait-large.png",
 			"small" : "might/heroes/oroon/portrait-small.png"
 		},
 
-		"spellbook" :
-		[
+		"spellbook" : [
 			"weakness"
 		],
 
-		"army" :
-		[
+		"army" : [
 			{
 				"creature" : "zerker",
 				"max" : 30,
@@ -47,8 +41,7 @@
 				"min" : 4
 			}
 		],
-		"skills" :
-		[
+		"skills" : [
 			{
 				"level" : "basic",
 				"skill" : "wisdom"
@@ -58,7 +51,7 @@
 				"skill" : "waterMagic"
 			}
 		],
-		
+
 		"specialty" : {
 			"bonuses" : {
 				"weakness" : {
@@ -70,4 +63,3 @@
 		}
 	}
 }
-

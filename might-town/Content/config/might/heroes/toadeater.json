@@ -1,35 +1,29 @@
 {
-	"toadeater" :
-	{
+	"toadeater" : {
 		"class" : "haruspex",
 		"female" : true,
-		"texts" :
-		{
+		"texts" : {
 			"name" : "Toadeater",
 			"biography" : "Toadeater is an industrious ogre skilled in hunting, skinning, and even tailoring crude clothing. She is also highly superstitious. On days when the omens are good, she will plunge into battle without any concern for her safety. But when the omens are bad, she won't even get out of bed.",
-			"specialty" :
-			{
+			"specialty" : {
 				"description" : "Bonus of Ice Bolt",
 				"tooltip" : "",
 				"name" : "Ice Bolt"
 			}
 		},
 
-		"images" :
-		{
+		"images" : {
 			"specialtySmall" : "might/heroes/toadeater/spec-small.png",
 			"specialtyLarge" : "might/heroes/toadeater/spec-large.png",
 			"large" : "might/heroes/toadeater/portrait-large.png",
 			"small" : "might/heroes/toadeater/portrait-small.png"
 		},
 
-		"spellbook" :
-		[
+		"spellbook" : [
 			"iceBolt"
 		],
 
-		"army" :
-		[
+		"army" : [
 			{
 				"creature" : "zerker",
 				"max" : 30,
@@ -47,8 +41,7 @@
 			}
 		],
 
-		"skills" :
-		[
+		"skills" : [
 			{
 				"level" : "basic",
 				"skill" : "wisdom"
@@ -58,7 +51,7 @@
 				"skill" : "waterMagic"
 			}
 		],
-		
+
 		"specialty" : {
 			"bonuses" : {
 				"iceBolt" : {

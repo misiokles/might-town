@@ -1,35 +1,29 @@
 {
-	"mshiva" : 
-	{
+	"mshiva" : {
 		"class" : "haruspex",
 		"female" : true,
-		"texts" :
-		{
+		"texts" : {
 			"name" : "Shiva",
 			"biography" : "Beautiful Shiva should have been her clan's religious leader, but her family was killed during the Reckoning while attempting to save some sacred animals. Despairing over the futility of all her ceremonies and sacrifices, Shiva abandoned the gods and took up a sword instead.",
-			"specialty" :
-			{
+			"specialty" : {
 				"description" : "Bonus of Mysticism",
 				"tooltip" : "",
 				"name" : "Mysticism"
 			}
 		},
 
-		"images" :
-		{
+		"images" : {
 			"specialtySmall" : "might/heroes/shiva/spec-small.png",
 			"specialtyLarge" : "might/heroes/shiva/spec-large.png",
 			"large" : "might/heroes/shiva/portrait-large.png",
 			"small" : "might/heroes/shiva/portrait-small.png"
 		},
 
-		"spellbook" :
-		[
+		"spellbook" : [
 			"visions"
 		],
 
-		"army" :
-		[
+		"army" : [
 			{
 				"creature" : "zerker",
 				"max" : 30,
@@ -47,8 +41,7 @@
 			}
 		],
 
-		"skills" :
-		[
+		"skills" : [
 			{
 				"level" : "basic",
 				"skill" : "wisdom"
@@ -58,7 +51,7 @@
 				"skill" : "mysticism"
 			}
 		],
-		
+
 		"specialty" : {
 			"bonuses" : {
 				"mysticism" : {
@@ -72,5 +65,3 @@
 		}
 	}
 }
-
-

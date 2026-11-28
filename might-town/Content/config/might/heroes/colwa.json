@@ -1,35 +1,29 @@
 {
-	"colwa" :
-	{
+	"colwa" : {
 		"class" : "haruspex",
 		"female" : true,
-		"texts" :
-		{
+		"texts" : {
 			"name" : "Colwa",
 			"biography" : "Colwa dreams of a day when her people will be at peace with the other races. That's why she often volunteers to be an envoy to foreign nations. Normally, someone so outspoken against war would be banished from Barbarian society, but Colwa also happens to be an excellent warrior.",
-			"specialty" :
-			{
+			"specialty" : {
 				"description" : "Bonus of Ice Bolt",
 				"tooltip" : "",
 				"name" : "Ice Bolt"
 			}
 		},
 
-		"images" :
-		{
+		"images" : {
 			"specialtySmall" : "might/heroes/colwa/spec-small.png",
 			"specialtyLarge" : "might/heroes/colwa/spec-large.png",
 			"large" : "might/heroes/colwa/portrait-large.png",
 			"small" : "might/heroes/colwa/portrait-small.png"
 		},
 
-		"spellbook" :
-		[
+		"spellbook" : [
 			"iceBolt"
 		],
 
-		"army" :
-		[
+		"army" : [
 			{
 				"creature" : "zerker",
 				"max" : 30,
@@ -47,8 +41,7 @@
 			}
 		],
 
-		"skills" :
-		[
+		"skills" : [
 			{
 				"level" : "basic",
 				"skill" : "wisdom"
@@ -58,15 +51,15 @@
 				"skill" : "waterMagic"
 			}
 		],
-		
-		"specialty": {
-			"bonuses": {
+
+		"specialty" : {
+			"bonuses" : {
 				"iceBolt" : {
-						"type": "SPECIAL_SPELL_LEV",
-						"subtype": "spell.iceBolt",
-						"val": 5 
-					}
-			}	
+					"type" : "SPECIAL_SPELL_LEV",
+					"subtype" : "spell.iceBolt",
+					"val" : 5
+				}
+			}
 		}
 	}
 }

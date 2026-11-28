@@ -1,34 +1,28 @@
 {
-	"yutena" :
-	{
+	"yutena" : {
 		"class" : "haruspex",
-		"female" : true,		
-		"texts" :
-		{
+		"female" : true,
+		"texts" : {
 			"name" : "Yutena",
 			"biography" : "Yutena was one of Kilgor's youngest wives, and he favored her by sparring with her daily, giving her many scars. Although she realizes he brought about the destruction of the world, Yutena still holds a soft spot for him and believes there will be no greater king. Her only regret is that she never had Kilgor's child.",
-			"specialty" :
-			{
+			"specialty" : {
 				"description" : "Haste bonus",
 				"tooltip" : "",
 				"name" : "Haste"
 			}
 		},
-		"images" :
-		{
+		"images" : {
 			"specialtySmall" : "might/heroes/yutena/spec-small.png",
 			"specialtyLarge" : "might/heroes/yutena/spec-large.png",
 			"large" : "might/heroes/yutena/portrait-large.png",
 			"small" : "might/heroes/yutena/portrait-small.png"
 		},
 
-		"spellbook" :
-		[
+		"spellbook" : [
 			"haste"
 		],
 
-		"army" :
-		[
+		"army" : [
 			{
 				"creature" : "zerker",
 				"max" : 30,
@@ -46,8 +40,7 @@
 			}
 		],
 
-		"skills" :
-		[
+		"skills" : [
 			{
 				"level" : "basic",
 				"skill" : "wisdom"
@@ -57,7 +50,7 @@
 				"skill" : "airMagic"
 			}
 		],
-		
+
 		"specialty" : {
 			"bonuses" : {
 				"weakness" : {

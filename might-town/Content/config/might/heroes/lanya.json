@@ -1,34 +1,28 @@
 {
-	"lanya" :
-	{
+	"lanya" : {
 		"class" : "haruspex",
-		"female" : true,		
-		"texts" :
-		{
+		"female" : true,
+		"texts" : {
 			"name" : "Lanya",
 			"biography" : "Long-limbed Lanya is able to run farther and faster than anyone she knows. Due to her incredible endurance, she was recruited as a war messenger. Because it is dangerous for a girl running alone from one battlefield to another, however, Lanya learned to fight as well.",
-			"specialty" :
-			{
+			"specialty" : {
 				"description" : "Haste bonus",
 				"tooltip" : "",
 				"name" : "Haste"
 			}
 		},
-		"images" :
-		{
+		"images" : {
 			"specialtySmall" : "might/heroes/lanya/spec-small.png",
 			"specialtyLarge" : "might/heroes/lanya/spec-large.png",
 			"large" : "might/heroes/lanya/portrait-large.png",
 			"small" : "might/heroes/lanya/portrait-small.png"
 		},
 
-		"spellbook" :
-		[
+		"spellbook" : [
 			"haste"
 		],
 
-		"army" :
-		[
+		"army" : [
 			{
 				"creature" : "zerker",
 				"max" : 30,
@@ -46,8 +40,7 @@
 			}
 		],
 
-		"skills" :
-		[
+		"skills" : [
 			{
 				"level" : "basic",
 				"skill" : "wisdom"
@@ -57,7 +50,7 @@
 				"skill" : "airMagic"
 			}
 		],
-		
+
 		"specialty" : {
 			"bonuses" : {
 				"weakness" : {

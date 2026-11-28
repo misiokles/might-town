@@ -1,36 +1,29 @@
 {
-	"jadne" :
-	{
+	"jadne" : {
 		"class" : "haruspex",
 		"female" : true,
-		"texts" :
-		{
+		"texts" : {
 			"name" : "Jadne",
 			"biography" : "Fiery-tempered Jadne is clanless because her father refuses to acknowledge her as his daughter. Such a harsh life has made her a strong fighter at a young age. Most people can't hold her gaze for long, for it reminds them of a certain famous Barbarian who loves to hack people apart.",
-			"specialty" :
-			{
+			"specialty" : {
 				"description" : "Bonus of Nomads",
 				"tooltip" : "",
 				"name" : "Nomads"
 			}
 		},
 
-		"images" :
-		{
+		"images" : {
 			"specialtySmall" : "might/heroes/jadne/spec-small.png",
 			"specialtyLarge" : "might/heroes/jadne/spec-large.png",
 			"large" : "might/heroes/jadne/portrait-large.png",
 			"small" : "might/heroes/jadne/portrait-small.png"
 		},
 
-		"spellbook" :
-		[
+		"spellbook" : [
 			"dispel"
 		],
 
-
-		"army" :
-		[
+		"army" : [
 			{
 				"creature" : "zerker",
 				"max" : 30,
@@ -48,14 +41,13 @@
 			}
 		],
 
-		"skills" : 
-		[
+		"skills" : [
 			{
 				"level" : "advanced",
 				"skill" : "wisdom"
 			}
 		],
-		
+
 		"specialty" : {
 			"creature" : "h4nomad"
 		}

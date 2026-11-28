@@ -1,29 +1,24 @@
 {
-	"myog" :
-	{
+	"myog" : {
 		"class" : "bzerk",
-		"texts" :
-		{
+		"texts" : {
 			"name" : "Yog",
 			"biography" : "Yog is a living contradiction. He may have the blue skin of his genie mother, but he has the battle fury and strength of his Barbarian father. At one time, he considered following his mother's path and embracing a life of magic, but his passion for warfare proved stronger.",
-			"specialty" :
-			{
+			"specialty" : {
 				"description" : "{Crystals}\r\n\r\nIncreases kingdom's crystal production by 1 per day.",
 				"tooltip" : "",
 				"name" : "+1 Crystal"
 			}
 		},
 
-		"images" :
-		{
+		"images" : {
 			"specialtySmall" : "might/heroes/yog/spec-small.png",
 			"specialtyLarge" : "might/heroes/yog/spec-large.png",
 			"large" : "might/heroes/yog/portrait-large.png",
 			"small" : "might/heroes/yog/portrait-small.png"
 		},
 
-		"army" :
-		[
+		"army" : [
 			{
 				"creature" : "zerker",
 				"max" : 30,
@@ -51,7 +46,7 @@
 				"skill" : "tactics"
 			}
 		],
-		
+
 		"specialty" : {
 			"bonuses" : {
 				"crystal" : {

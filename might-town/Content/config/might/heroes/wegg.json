@@ -1,29 +1,24 @@
 {
-	"wegg" :
-	{
+	"wegg" : {
 		"class" : "bzerk",
-		"texts" :
-		{
+		"texts" : {
 			"name" : "Wegg",
 			"biography" : "There are few Barbarians as skilled in warfare as Wegg. He can proudly tell you how he got each of his numerous scars and how he took revenge on the one who gave it to him. His bravado aside, one can't survive so many injuries without being a tremendous warrior.",
-			"specialty" :
-			{
+			"specialty" : {
 				"description" : "Bonus of Behemoths",
 				"tooltip" : "",
 				"name" : "Behemoths"
 			}
 		},
 
-		"images" :
-		{
+		"images" : {
 			"specialtySmall" : "might/heroes/wegg/spec-small.png",
 			"specialtyLarge" : "might/heroes/wegg/spec-large.png",
 			"large" : "might/heroes/wegg/portrait-large.png",
 			"small" : "might/heroes/wegg/portrait-small.png"
 		},
 
-		"army" :
-		[
+		"army" : [
 			{
 				"creature" : "zerker",
 				"max" : 20,
@@ -41,8 +36,7 @@
 			}
 		],
 
-		"skills" :
-		[
+		"skills" : [
 			{
 				"level" : "basic",
 				"skill" : "logistics"
@@ -52,10 +46,9 @@
 				"skill" : "scouting"
 			}
 		],
-		
+
 		"specialty" : {
 			"creature" : "behe"
 		}
 	}
 }
-

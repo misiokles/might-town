@@ -1,29 +1,24 @@
 {
-	"dogwoggle" :
-	{
+	"dogwoggle" : {
 		"class" : "bzerk",
-		"texts" :
-		{
+		"texts" : {
 			"name" : "Dogwoggle",
 			"biography" : "Dogwoggle is a hapless hero who has a way of getting into trouble. He often brags about his abilities (which are questionable) and exhibits unflagging confidence no matter how often he fails. However, with his mindless persistence, he always manages to stumble out of trouble and come out on top.",
-			"specialty" :
-			{
+			"specialty" : {
 				"description" : "Bonus of Harpies",
 				"tooltip" : "",
 				"name" : "Harpies"
 			}
 		},
 
-		"images" :
-		{
+		"images" : {
 			"specialtySmall" : "might/heroes/dogwoggle/spec-small.png",
 			"specialtyLarge" : "might/heroes/dogwoggle/spec-large.png",
 			"large" : "might/heroes/dogwoggle/portrait-large.png",
 			"small" : "might/heroes/dogwoggle/portrait-small.png"
 		},
 
-		"army" :
-		[
+		"army" : [
 			{
 				"creature" : "zerker",
 				"max" : 20,
@@ -41,8 +36,7 @@
 			}
 		],
 
-		"skills" :
-		[
+		"skills" : [
 			{
 				"level" : "basic",
 				"skill" : "logistics"
@@ -52,10 +46,9 @@
 				"skill" : "scouting"
 			}
 		],
-		
+
 		"specialty" : {
 			"creature" : "h4harp"
 		}
 	}
 }
-

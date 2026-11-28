@@ -1,35 +1,29 @@
 {
-	"nef" :
-	{
+	"nef" : {
 		"class" : "haruspex",
 		"female" : true,
-		"texts" :
-		{
+		"texts" : {
 			"name" : "Nef",
 			"biography" : "Because most of her tribe perished in the Reckoning, Nef's people joined with another clan to survive. Through no choice of her own, Nef is now married to a man she doesn't know. Thankfully, he's a warrior who has no time for frivolous things such as love, and is rarely home.",
-			"specialty" :
-			{
+			"specialty" : {
 				"description" : "+350 Gold per day",
 				"tooltip" : "",
 				"name" : "+350 Gold"
 			}
 		},
 
-		"images" :
-		{
+		"images" : {
 			"specialtySmall" : "might/heroes/nef/spec-small.png",
 			"specialtyLarge" : "might/heroes/nef/spec-large.png",
 			"large" : "might/heroes/nef/portrait-large.png",
 			"small" : "might/heroes/nef/portrait-small.png"
 		},
 
-		"spellbook" :
-		[
+		"spellbook" : [
 			"viewEarth"
 		],
 
-		"army" :
-		[
+		"army" : [
 			{
 				"creature" : "zerker",
 				"max" : 30,
@@ -47,8 +41,7 @@
 			}
 		],
 
-		"skills" :
-		[
+		"skills" : [
 			{
 				"level" : "basic",
 				"skill" : "wisdom"
@@ -58,7 +51,7 @@
 				"skill" : "estates"
 			}
 		],
-		
+
 		"specialty" : {
 			"bonuses" : {
 				"gold" : {
@@ -70,4 +63,3 @@
 		}
 	}
 }
-

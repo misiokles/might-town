@@ -1,29 +1,24 @@
 {
-	"crag" :
-	{
+	"crag" : {
 		"class" : "bzerk",
-		"texts" :
-		{
+		"texts" : {
 			"name" : "Crag",
 			"biography" : "Crag Hack will forever remain an opportunist, fighting for pleasure and profit instead of foolish intangibles like ideals or beliefs. Even his narrow escape from the destruction of the old world has failed to give him a more profound outlook on life.",
-			"specialty" :
-			{
+			"specialty" : {
 				"description" : "Bonus of Berserkers.",
 				"tooltip" : "",
 				"name" : "zerker"
 			}
 		},
 
-		"images" :
-		{
+		"images" : {
 			"specialtySmall" : "might/heroes/crag/spec-small.png",
 			"specialtyLarge" : "might/heroes/crag/spec-large.png",
 			"large" : "might/heroes/crag/portrait-large.png",
 			"small" : "might/heroes/crag/portrait-small.png"
 		},
 
-		"army" :
-		[
+		"army" : [
 			{
 				"creature" : "zerker",
 				"max" : 25,
@@ -41,8 +36,7 @@
 			}
 		],
 
-		"skills" :
-		[
+		"skills" : [
 			{
 				"level" : "basic",
 				"skill" : "archery"
@@ -52,7 +46,7 @@
 				"skill" : "luck"
 			}
 		],
-		
+
 		"specialty" : {
 			"creature" : "zerker"
 		}

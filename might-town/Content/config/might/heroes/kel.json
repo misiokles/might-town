@@ -1,35 +1,29 @@
 {
-	"kel" : 
-	{
+	"kel" : {
 		"class" : "haruspex",
 		"female" : true,
-		"texts" :
-		{
+		"texts" : {
 			"name" : "Kel",
 			"biography" : "As soon as Kel came of age, her people married her to their War God in a spectacular and bloody ceremony. Now, it is said that each time she is victorious over an enemy, she will take their power until the day that she, too, becomes a goddess and joins her husband.",
-			"specialty" :
-			{
+			"specialty" : {
 				"description" : "Bonus of Mysticism",
 				"tooltip" : "",
 				"name" : "Mysticism"
 			}
 		},
 
-		"images" :
-		{
+		"images" : {
 			"specialtySmall" : "might/heroes/kel/spec-small.png",
 			"specialtyLarge" : "might/heroes/kel/spec-large.png",
 			"large" : "might/heroes/kel/portrait-large.png",
 			"small" : "might/heroes/kel/portrait-small.png"
 		},
 
-		"spellbook" :
-		[
+		"spellbook" : [
 			"visions"
 		],
 
-		"army" :
-		[
+		"army" : [
 			{
 				"creature" : "zerker",
 				"max" : 30,
@@ -47,8 +41,7 @@
 			}
 		],
 
-		"skills" :
-		[
+		"skills" : [
 			{
 				"level" : "basic",
 				"skill" : "wisdom"
@@ -58,7 +51,7 @@
 				"skill" : "mysticism"
 			}
 		],
-		
+
 		"specialty" : {
 			"bonuses" : {
 				"mysticism" : {
@@ -72,5 +65,3 @@
 		}
 	}
 }
-
-

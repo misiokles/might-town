@@ -5,30 +5,35 @@
 	"contact" : "",
 	"version" : "0.83",
 	"modType" : "Town",
-	"compatibility" :
-	{
+	"compatibility" : {
 		"min" : "1.6.0"
-	},	
-	"changelog" :
-	{
+	},
+	"changelog" : {
 		"0.83" : [
 			"VCMI 1.8 JSON migration: Updated hero-level scaling to named GROWS_WITH_LEVEL parameters."
 		],
-		"0.82"   : [ "Update to vcmi-1.6 format" ],
-		"0.81"   : [ "Update to vcmi-1.5 format" ],
-		"0.80"   : [ "Initial release" ]
+		"0.82" : [
+			"Update to vcmi-1.6 format"
+		],
+		"0.81" : [
+			"Update to vcmi-1.5 format"
+		],
+		"0.80" : [
+			"Initial release"
+		]
 	},
-	"chinese": {
+	"chinese" : {
 		"name" : "力量",
 		"description" : "英雄无敌4力量城镇。",
 		"translations" : [
 			"translation/might/chinese.json"
 		]
-	},	
-	
-    "factions" : [ "config/might/town.json" ],
-	"creatures" :
-	[
+	},
+
+	"factions" : [
+		"config/might/town.json"
+	],
+	"creatures" : [
 		"config/might/creatures/zerker.json",
 		"config/might/creatures/cent.json",
 		"config/might/creatures/h4harp.json",
@@ -40,42 +45,39 @@
 		"config/might/creatures/fchamp.json",
 		"config/might/creatures/mchamp.json"
 	],
-	"heroClasses" :
-	[
+	"heroClasses" : [
 		"config/might/classes/bzerk.json",
 		"config/might/classes/haruspex.json"
 	],
-	"objects" : 
-	[ 
-	"config/might/dwellings.json"
+	"objects" : [
+		"config/might/dwellings.json"
 	],
-	"heroes" :
-	[
+	"heroes" : [
 		"config/might/heroes/bofmog.json",
 		"config/might/heroes/bron.json",
-	    "config/might/heroes/crag.json",
+		"config/might/heroes/crag.json",
 		"config/might/heroes/dogwoggle.json",
 		"config/might/heroes/ferret.json",
 		"config/might/heroes/hagnar.json",
-		"config/might/heroes/khorrun.json",		
-		"config/might/heroes/krellion.json",	
+		"config/might/heroes/khorrun.json",
+		"config/might/heroes/krellion.json",
 		"config/might/heroes/tazar.json",
 		"config/might/heroes/trome.json",
-		"config/might/heroes/wegg.json",		
-		"config/might/heroes/wolfric.json",	
+		"config/might/heroes/wegg.json",
+		"config/might/heroes/wolfric.json",
 		"config/might/heroes/yog.json",
 		"config/might/heroes/abegga.json",
 		"config/might/heroes/colwa.json",
-		"config/might/heroes/drenka.json",		
+		"config/might/heroes/drenka.json",
 		"config/might/heroes/jadne.json",
-		"config/might/heroes/kel.json",		
-	    "config/might/heroes/lanya.json",	
+		"config/might/heroes/kel.json",
+		"config/might/heroes/lanya.json",
 		"config/might/heroes/nef.json",
 		"config/might/heroes/oroon.json",
 		"config/might/heroes/ranella.json",
-		"config/might/heroes/shiva.json",		
+		"config/might/heroes/shiva.json",
 		"config/might/heroes/toadeater.json",
-		"config/might/heroes/vix.json",		
+		"config/might/heroes/vix.json",
 		"config/might/heroes/yutena.json"
 	]
 }
