@@ -35,7 +35,7 @@
 
 		"growth" : 15,
 		"hitPoints" : 4,
-		"horde" : 10,
+		"horde" : 15,
 		"level" : 1,
 		"sound" : {
 			"attack" : "might/beratk.wav",

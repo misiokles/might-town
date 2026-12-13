@@ -14,7 +14,7 @@
 						"mask" : [
 							"VVV",
 							"VVV",
-							"BAB"
+							"VAB"
 						]
 					}
 				}
@@ -31,8 +31,8 @@
 						"animation" : "might/adventure-map/dwell2.def",
 						"mask" : [
 							"VVV",
-							"BBB",
-							"BAB"
+							"VBB",
+							"VAB"
 						]
 					}
 				}
@@ -67,8 +67,8 @@
 						"animation" : "might/adventure-map/dwell4.def",
 						"mask" : [
 							"VVV",
-							"BBB",
-							"BAB"
+							"VBB",
+							"VAB"
 						]
 					}
 				}
@@ -87,7 +87,7 @@
 						"mask" : [
 							"VVV",
 							"VBV",
-							"BAB"
+							"VAB"
 						]
 					}
 				}
@@ -105,8 +105,8 @@
 						"animation" : "might/adventure-map/dwell6.def",
 						"mask" : [
 							"VVV",
-							"BBB",
-							"BAB"
+							"VBB",
+							"VAB"
 						]
 					}
 				}
@@ -124,8 +124,8 @@
 						"animation" : "might/adventure-map/dwell7.def",
 						"mask" : [
 							"VVV",
-							"BBB",
-							"BAB"
+							"VBB",
+							"VAB"
 						]
 					}
 				}
@@ -143,8 +143,8 @@
 						"animation" : "might/adventure-map/dwell8.def",
 						"mask" : [
 							"VVV",
-							"BBB",
-							"BAB"
+							"VBB",
+							"VAB"
 						]
 					}
 				}

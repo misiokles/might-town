@@ -60,6 +60,7 @@
 		},
 		"doubleWide" : true,
 		"growth" : 8,
+		"horde" : 10,
 		"hitPoints" : 15,
 		"shots" : 20,
 		"level" : 2,

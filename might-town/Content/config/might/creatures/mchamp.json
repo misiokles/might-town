@@ -1,5 +1,6 @@
 {
 	"mchamp" : {
+		"cost" : {},
 		"name" : {
 			"plural" : "Barbarians",
 			"singular" : "Barbarian"

@@ -3,12 +3,13 @@
 	"description" : "Heroes IV Might/Stronghold Town",
 	"author" : "AcidChalk",
 	"contact" : "",
-	"version" : "0.83",
+	"version" : "0.84",
 	"modType" : "Town",
 	"compatibility" : {
-		"min" : "1.6.0"
+		"min" : "1.8.0"
 	},
 	"changelog" : {
+		"0.84" : ["VCMI 1.8 compatibility and archival configuration cleanup.", "Updated legacy spell specialties.", "Migrated spell specialty scaling.", "Updated native terrain configuration.", "Corrected adventure map object masks.", "Corrected creature growth configuration."],
 		"0.83" : [
 			"VCMI 1.8 JSON migration: Updated hero-level scaling to named GROWS_WITH_LEVEL parameters."
 		],

@@ -7,7 +7,7 @@
 		},
 		"name" : "Might",
 		"boat" : "boatCastle",
-		"nativeTerrain" : "grass",
+		"nativeTerrain" : [ "grass" ],
 		"puzzleMap" : {
 			"prefix" : "might/puzzle-map/PUZ",
 			"pieces" : [
@@ -322,6 +322,7 @@
 					}
 				},
 				"dock" : {
+					"id" : 6,
 					"name" : "Shipyard",
 					"description" : "The Shipyard allows you to purchase ships.",
 					"cost" : {
@@ -446,6 +447,7 @@
 					}
 				},
 				"hordeHalflings" : {
+					"id" : 18,
 					"description" : "The Breeding Pens increases weekly production of Centaurs by 10 per week.",
 					"name" : "Breeding Pens",
 					"cost" : {
@@ -453,6 +455,7 @@
 					}
 				},
 				"hordeHalflingsUpgr" : {
+					"id" : 24,
 					"description" : "The Wrestling Pits increases weekly production of Berserkers by 15 per week.",
 					"name" : "Wrestling Pits",
 					"cost" : {
@@ -464,6 +467,7 @@
 					]
 				},
 				"caravan" : {
+					"id" : 17,
 					"description" : "The Caravan earns your kingdom 250 gold per day.",
 					"produce" : {
 						"gold" : 250
@@ -471,6 +475,7 @@
 					"name" : "Caravan"
 				},
 				"boat" : {
+					"id" : 20,
 					"description" : "Your crew awaits.",
 					"name" : "Ship",
 					"cost" : {
@@ -481,6 +486,7 @@
 					]
 				},
 				"arena" : {
+					"id" : 21,
 					"description" : "The Arena of Honor increases one of the primary skills of a visiting hero +1 (not implemented).",
 					"name" : "Arena of Honor",
 					"cost" : {
@@ -510,6 +516,7 @@
 					"mode" : "grail"
 				},
 				"dwelling1" : {
+					"id" : 30,
 					"description" : "Longhouse allows you to recruit Berserkers.",
 					"name" : "Longhouse",
 					"cost" : {
@@ -522,6 +529,7 @@
 					]
 				},
 				"dwelling2" : {
+					"id" : 31,
 					"description" : "Centaur Stables allows you to recruit Centaurs.",
 					"name" : "Centaur Stables",
 					"cost" : {
@@ -534,6 +542,7 @@
 					]
 				},
 				"dwelling3" : {
+					"id" : 32,
 					"description" : "Harpy Peak allows you to recruit Harpies.",
 					"name" : "Harpy Peak",
 					"cost" : {
@@ -551,6 +560,7 @@
 					]
 				},
 				"dwelling4" : {
+					"id" : 33,
 					"description" : "Nomad Tents allows you to recruit Nomads.",
 					"name" : "Nomad Tents",
 					"cost" : {
@@ -569,6 +579,7 @@
 					]
 				},
 				"dwelling5" : {
+					"id" : 34,
 					"description" : "Cyclops Cave allows you to recruit Cyclopses.",
 					"name" : "Cyclops Cave",
 					"cost" : {
@@ -580,6 +591,7 @@
 					]
 				},
 				"dwelling6" : {
+					"id" : 35,
 					"description" : "Ogre Fort allows you to recruit Ogre Magi.",
 					"name" : "Ogre Fort",
 					"cost" : {
@@ -596,8 +608,9 @@
 					]
 				},
 				"dwelling7" : {
-					"description" : "Cliff Nest allows you to recruit Thunderbirds.",
-					"name" : "Cliff Nest",
+					"id" : 36,
+					"description" : "Behemoth Crag allows you to recruit Behemoths.",
+					"name" : "Behemoth Crag",
 					"cost" : {
 						"gold" : 12000,
 						"wood" : 10,
@@ -615,8 +628,9 @@
 					]
 				},
 				"dwellingUpgrade7" : {
-					"description" : "Behemoth Crag allows you to recruit Behemoths.",
-					"name" : "Behemoth Crag",
+					"id" : 43,
+					"description" : "Cliff Nest allows you to recruit Thunderbirds.",
+					"name" : "Cliff Nest",
 					"cost" : {
 						"gems" : 15,
 						"gold" : 20000,
@@ -734,8 +748,8 @@
 			"guildWindow" : "might/town-screen/mage-guild",
 			"hallBackground" : "TPTHBKFR",
 			"horde" : [
-				0,
-				-1
+				1,
+				0
 			],
 			"icons" : {
 				"village" : {
@@ -1234,7 +1248,9 @@
 						"caravan"
 					],
 					[
-						"hordeHalflings",
+						"hordeHalflings"
+					],
+					[
 						"hordeHalflingsUpgr"
 					]
 				],
