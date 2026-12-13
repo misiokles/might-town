@@ -7,7 +7,9 @@
 		},
 		"name" : "Might",
 		"boat" : "boatCastle",
-		"nativeTerrain" : [ "grass" ],
+		"nativeTerrain" : [
+			"grass"
+		],
 		"puzzleMap" : {
 			"prefix" : "might/puzzle-map/PUZ",
 			"pieces" : [
